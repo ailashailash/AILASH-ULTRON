@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="700" viewBox="0 0 1200 700">
+<rect width="1200" height="700" rx="24" fill="#080d1b"/>
+<rect x="55" y="55" width="1090" height="590" rx="20" fill="#111a2b" stroke="#46516d" stroke-width="3"/>
+<rect x="80" y="80" width="1040" height="55" rx="10" fill="#1b263b"/>
+<circle cx="108" cy="107" r="8" fill="#ff5268"/><circle cx="135" cy="107" r="8" fill="#ffbd57"/><circle cx="162" cy="107" r="8" fill="#6de0a0"/>
+<text x="600" y="116" text-anchor="middle" fill="#dce5f7" font-family="monospace" font-size="21">AILASH // ULTRON CORE</text>
+<circle cx="600" cy="365" r="155" fill="none" stroke="#ff5268" stroke-width="4" opacity=".7"/>
+<circle cx="600" cy="365" r="125" fill="none" stroke="#ffad68" stroke-width="3" stroke-dasharray="14 10"/>
+<circle cx="600" cy="365" r="80" fill="#281b2c" stroke="#ff5268" stroke-width="4"/>
+<path d="M550 330L580 315H620L650 330L660 365L650 400L620 415H580L550 400L540 365Z" fill="none" stroke="#ff8c72" stroke-width="5"/>
+<circle cx="600" cy="365" r="15" fill="#ff5268"/>
+<text x="600" y="570" fill="#f1f4ff" font-family="Arial" font-size="25" text-anchor="middle">PC 3D CORE / HAND TRACKING VIEW</text>
+<text x="600" y="605" fill="#929fba" font-family="Arial" font-size="17" text-anchor="middle">Illustrative interface graphic — not an application screenshot</text>
+</svg>

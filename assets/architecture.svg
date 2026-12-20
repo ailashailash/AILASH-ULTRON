@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="650" viewBox="0 0 1200 650">
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#0b1020"/><stop offset="1" stop-color="#1b1530"/></linearGradient><marker id="a" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0 0L9 3L0 6Z" fill="#ff6176"/></marker></defs>
+<rect width="1200" height="650" rx="24" fill="url(#bg)"/>
+<text x="600" y="58" fill="white" font-family="Arial" font-size="30" text-anchor="middle" font-weight="bold">AILASH ULTRON CORE — SYSTEM ARCHITECTURE</text>
+<g font-family="Arial" text-anchor="middle">
+<rect x="70" y="150" width="300" height="180" rx="18" fill="#182641" stroke="#65b9ff" stroke-width="3"/>
+<text x="220" y="195" fill="#8bd0ff" font-size="25" font-weight="bold">PHONE</text><text x="220" y="238" fill="white" font-size="20">Browser camera</text><text x="220" y="273" fill="white" font-size="18">Camera permission</text><text x="220" y="303" fill="#b8c8df" font-size="16">phone-camera.html</text>
+<rect x="450" y="120" width="300" height="240" rx="18" fill="#2b1b2c" stroke="#ff6176" stroke-width="3"/>
+<text x="600" y="165" fill="#ff8290" font-size="25" font-weight="bold">PYTHON SERVER</text><text x="600" y="210" fill="white" font-size="20">HTTPS hosting</text><text x="600" y="245" fill="white" font-size="20">WebRTC signalling</text><text x="600" y="280" fill="white" font-size="18">TCP port 8443</text><text x="600" y="320" fill="#d6b9c5" font-size="16">server.py</text>
+<rect x="830" y="150" width="300" height="180" rx="18" fill="#20233d" stroke="#b28cff" stroke-width="3"/>
+<text x="980" y="195" fill="#c7a8ff" font-size="25" font-weight="bold">PC BROWSER</text><text x="980" y="238" fill="white" font-size="20">WebRTC video</text><text x="980" y="273" fill="white" font-size="18">MediaPipe hand tracking</text><text x="980" y="303" fill="#c9c3df" font-size="16">Three.js 3D core</text>
+<path d="M370 235H445M750 235H825" stroke="#ff6176" stroke-width="5" marker-end="url(#a)"/>
+<text x="408" y="215" fill="#ffb2bc" font-size="15">HTTPS</text><text x="788" y="215" fill="#ffb2bc" font-size="15">WebRTC</text>
+<rect x="300" y="440" width="600" height="115" rx="18" fill="#111a2a" stroke="#536887" stroke-width="2"/>
+<text x="600" y="480" fill="#ffffff" font-size="23" font-weight="bold">LOCAL NETWORK / WI-FI</text><text x="600" y="518" fill="#b9c7dc" font-size="18">Both devices reach the PC on TCP 8443</text>
+<path d="M220 330V390H420V435M980 330V390H780V435" fill="none" stroke="#7186a8" stroke-width="3" stroke-dasharray="8 8"/>
+</g></svg>

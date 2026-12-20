@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="700" viewBox="0 0 1200 700">
+<rect width="1200" height="700" rx="24" fill="#0b1020"/>
+<rect x="420" y="45" width="360" height="610" rx="48" fill="#171f32" stroke="#8493b4" stroke-width="5"/>
+<rect x="445" y="100" width="310" height="500" rx="20" fill="#101a2b"/>
+<rect x="555" y="65" width="90" height="9" rx="5" fill="#8493b4"/>
+<circle cx="600" cy="325" r="115" fill="#182c45" stroke="#65b9ff" stroke-width="4"/>
+<path d="M570 390L560 325L570 270Q575 250 588 263L592 310L600 235Q606 215 618 235L617 307L632 255Q645 240 651 260L640 320L655 292Q670 280 675 300L660 365Q645 410 610 420Z" fill="none" stroke="#8bd0ff" stroke-width="8" stroke-linejoin="round"/>
+<text x="600" y="475" text-anchor="middle" fill="#ffffff" font-family="Arial" font-size="24" font-weight="bold">PHONE CAMERA</text>
+<rect x="485" y="510" width="230" height="55" rx="12" fill="#b52f4c"/>
+<text x="600" y="545" text-anchor="middle" fill="white" font-family="Arial" font-size="19">ACTIVATE CAMERA</text>
+<text x="600" y="625" text-anchor="middle" fill="#aebbd2" font-family="Arial" font-size="16">Illustrative concept — actual page may differ</text>
+</svg>

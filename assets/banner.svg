@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="420" viewBox="0 0 1400 420">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#070b18"/><stop offset="1" stop-color="#17102b"/></linearGradient>
+  <linearGradient id="red" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#ff334f"/><stop offset="1" stop-color="#ff9b55"/></linearGradient>
+  <filter id="glow"><feGaussianBlur stdDeviation="7" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<rect width="1400" height="420" rx="28" fill="url(#bg)"/>
+<g opacity=".18" stroke="#9ba9d8"><path d="M0 80H1400M0 160H1400M0 240H1400M0 320H1400M140 0V420M280 0V420M420 0V420M560 0V420M700 0V420M840 0V420M980 0V420M1120 0V420M1260 0V420"/></g>
+<circle cx="1110" cy="210" r="125" fill="none" stroke="#ff405c" stroke-width="3" opacity=".65" filter="url(#glow)"/>
+<circle cx="1110" cy="210" r="95" fill="none" stroke="#ff9b55" stroke-width="2" stroke-dasharray="12 10"/>
+<path d="M1065 150L1090 135H1130L1155 150L1170 190V230L1155 270L1130 285H1090L1065 270L1050 230V190Z" fill="none" stroke="url(#red)" stroke-width="5" filter="url(#glow)"/>
+<path d="M1080 190L1100 180L1120 190L1140 180M1080 230L1100 240L1120 230L1140 240" fill="none" stroke="#ff5367" stroke-width="5"/>
+<circle cx="1110" cy="210" r="12" fill="#ff405c" filter="url(#glow)"/>
+<text x="90" y="155" fill="#ff5268" font-family="monospace" font-size="24" letter-spacing="8">AILASH // PROJECT</text>
+<text x="84" y="245" fill="#ffffff" font-family="Arial,sans-serif" font-size="76" font-weight="700">ULTRON CORE</text>
+<text x="92" y="300" fill="#b9c2df" font-family="Arial,sans-serif" font-size="28">PHONE CAMERA  →  PC HAND CONTROL</text>
+<text x="92" y="355" fill="#8792b5" font-family="monospace" font-size="17">WEBRTC  •  MEDIAPIPE  •  THREE.JS  •  PYTHON</text>
+</svg>
